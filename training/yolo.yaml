@@ -1,0 +1,7 @@
+# Relative to the upstream YOLOv5 v7.0 checkout
+path: ../datasets/waste
+train: train/images
+val: val/images
+test: test/images
+nc: 4
+names: ['recyclable waste', 'hazardous waste', 'kitchen waste', 'other waste']
